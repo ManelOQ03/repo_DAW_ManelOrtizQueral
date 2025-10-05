@@ -1,1 +1,1 @@
-conflicto
+conflicto creado
